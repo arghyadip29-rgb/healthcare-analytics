@@ -1,0 +1,8 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\acer\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "python.pythonPath": "C:\\Users\\acer\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "pylance.languageServer": "Default",
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.python"
+    }
+}

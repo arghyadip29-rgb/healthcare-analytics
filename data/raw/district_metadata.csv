@@ -1,0 +1,703 @@
+state_name,district_name,district_code
+Uttar Pradesh,Agra,D0001
+Uttar Pradesh,Aligarh,D0002
+Uttar Pradesh,Allahabad,D0003
+Uttar Pradesh,Ambedkar Nagar,D0004
+Uttar Pradesh,Amethi,D0005
+Uttar Pradesh,Amroha,D0006
+Uttar Pradesh,Auraiya,D0007
+Uttar Pradesh,Azamgarh,D0008
+Uttar Pradesh,Baghpat,D0009
+Uttar Pradesh,Bahraich,D0010
+Uttar Pradesh,Ballia,D0011
+Uttar Pradesh,Balrampur,D0012
+Uttar Pradesh,Banda,D0013
+Uttar Pradesh,Barabanki,D0014
+Uttar Pradesh,Bareilly,D0015
+Uttar Pradesh,Basti,D0016
+Uttar Pradesh,Bijnor,D0017
+Uttar Pradesh,Budaun,D0018
+Uttar Pradesh,Bulandshahr,D0019
+Uttar Pradesh,Chandauli,D0020
+Uttar Pradesh,Chitrakoot,D0021
+Uttar Pradesh,Deoria,D0022
+Uttar Pradesh,Etah,D0023
+Uttar Pradesh,Etawah,D0024
+Uttar Pradesh,Faizabad,D0025
+Uttar Pradesh,Farrukhabad,D0026
+Uttar Pradesh,Fatehpur,D0027
+Uttar Pradesh,Firozabad,D0028
+Uttar Pradesh,Gautam Buddha Nagar,D0029
+Uttar Pradesh,Ghaziabad,D0030
+Uttar Pradesh,Ghazipur,D0031
+Uttar Pradesh,Gonda,D0032
+Uttar Pradesh,Gorakhpur,D0033
+Uttar Pradesh,Hamirpur,D0034
+Uttar Pradesh,Hapur,D0035
+Uttar Pradesh,Hardoi,D0036
+Uttar Pradesh,Hathras,D0037
+Uttar Pradesh,Jalaun,D0038
+Uttar Pradesh,Jaunpur,D0039
+Uttar Pradesh,Jhansi,D0040
+Uttar Pradesh,Kannauj,D0041
+Uttar Pradesh,Kanpur Dehat,D0042
+Uttar Pradesh,Kanpur Nagar,D0043
+Uttar Pradesh,Kasganj,D0044
+Uttar Pradesh,Kaushambi,D0045
+Uttar Pradesh,Kushinagar,D0046
+Uttar Pradesh,Lakhimpur Kheri,D0047
+Uttar Pradesh,Lalitpur,D0048
+Uttar Pradesh,Lucknow,D0049
+Uttar Pradesh,Maharajganj,D0050
+Uttar Pradesh,Mahoba,D0051
+Uttar Pradesh,Mainpuri,D0052
+Uttar Pradesh,Mathura,D0053
+Uttar Pradesh,Mau,D0054
+Uttar Pradesh,Meerut,D0055
+Uttar Pradesh,Mirzapur,D0056
+Uttar Pradesh,Moradabad,D0057
+Uttar Pradesh,Muzaffarnagar,D0058
+Uttar Pradesh,Pilibhit,D0059
+Uttar Pradesh,Pratapgarh,D0060
+Uttar Pradesh,Raebareli,D0061
+Uttar Pradesh,Rampur,D0062
+Uttar Pradesh,Saharanpur,D0063
+Uttar Pradesh,Sambhal,D0064
+Uttar Pradesh,Sant Kabir Nagar,D0065
+Uttar Pradesh,Shahjahanpur,D0066
+Uttar Pradesh,Shravasti,D0067
+Uttar Pradesh,Siddharthnagar,D0068
+Uttar Pradesh,Sitapur,D0069
+Uttar Pradesh,Sonbhadra,D0070
+Uttar Pradesh,Sultanpur,D0071
+Uttar Pradesh,Unnao,D0072
+Uttar Pradesh,Varanasi,D0073
+Maharashtra,Ahmednagar,D0074
+Maharashtra,Akola,D0075
+Maharashtra,Amravati,D0076
+Maharashtra,Aurangabad,D0077
+Maharashtra,Beed,D0078
+Maharashtra,Bhandara,D0079
+Maharashtra,Buldhana,D0080
+Maharashtra,Chandrapur,D0081
+Maharashtra,Dhule,D0082
+Maharashtra,Gadchiroli,D0083
+Maharashtra,Gondia,D0084
+Maharashtra,Hingoli,D0085
+Maharashtra,Jalgaon,D0086
+Maharashtra,Jalna,D0087
+Maharashtra,Kolhapur,D0088
+Maharashtra,Latur,D0089
+Maharashtra,Mumbai City,D0090
+Maharashtra,Mumbai Suburban,D0091
+Maharashtra,Nagpur,D0092
+Maharashtra,Nanded,D0093
+Maharashtra,Nandurbar,D0094
+Maharashtra,Nashik,D0095
+Maharashtra,Osmanabad,D0096
+Maharashtra,Palghar,D0097
+Maharashtra,Parbhani,D0098
+Maharashtra,Pune,D0099
+Maharashtra,Raigad,D0100
+Maharashtra,Ratnagiri,D0101
+Maharashtra,Sangli,D0102
+Maharashtra,Satara,D0103
+Maharashtra,Sindhudurg,D0104
+Maharashtra,Solapur,D0105
+Maharashtra,Thane,D0106
+Maharashtra,Wardha,D0107
+Maharashtra,Washim,D0108
+Maharashtra,Yavatmal,D0109
+Bihar,Araria,D0110
+Bihar,Arwal,D0111
+Bihar,Aurangabad,D0112
+Bihar,Banka,D0113
+Bihar,Begusarai,D0114
+Bihar,Bhagalpur,D0115
+Bihar,Bhojpur,D0116
+Bihar,Buxar,D0117
+Bihar,Darbhanga,D0118
+Bihar,East Champaran,D0119
+Bihar,Gaya,D0120
+Bihar,Gopalganj,D0121
+Bihar,Jamui,D0122
+Bihar,Jehanabad,D0123
+Bihar,Kaimur,D0124
+Bihar,Katihar,D0125
+Bihar,Khagaria,D0126
+Bihar,Kishanganj,D0127
+Bihar,Lakhisarai,D0128
+Bihar,Madhepura,D0129
+Bihar,Madhubani,D0130
+Bihar,Munger,D0131
+Bihar,Muzaffarpur,D0132
+Bihar,Nalanda,D0133
+Bihar,Nawada,D0134
+Bihar,Patna,D0135
+Bihar,Purnia,D0136
+Bihar,Rohtas,D0137
+Bihar,Saharsa,D0138
+Bihar,Samastipur,D0139
+Bihar,Saran,D0140
+Bihar,Sheikhpura,D0141
+Bihar,Sheohar,D0142
+Bihar,Sitamarhi,D0143
+Bihar,Siwan,D0144
+Bihar,Supaul,D0145
+Bihar,Vaishali,D0146
+Bihar,West Champaran,D0147
+Rajasthan,Ajmer,D0148
+Rajasthan,Alwar,D0149
+Rajasthan,Banswara,D0150
+Rajasthan,Baran,D0151
+Rajasthan,Barmer,D0152
+Rajasthan,Bharatpur,D0153
+Rajasthan,Bhilwara,D0154
+Rajasthan,Bikaner,D0155
+Rajasthan,Bundi,D0156
+Rajasthan,Chittorgarh,D0157
+Rajasthan,Churu,D0158
+Rajasthan,Dausa,D0159
+Rajasthan,Dholpur,D0160
+Rajasthan,Dungarpur,D0161
+Rajasthan,Hanumangarh,D0162
+Rajasthan,Jaipur,D0163
+Rajasthan,Jaisalmer,D0164
+Rajasthan,Jalore,D0165
+Rajasthan,Jhalawar,D0166
+Rajasthan,Jhunjhunu,D0167
+Rajasthan,Jodhpur,D0168
+Rajasthan,Karauli,D0169
+Rajasthan,Kota,D0170
+Rajasthan,Nagaur,D0171
+Rajasthan,Pali,D0172
+Rajasthan,Pratapgarh,D0173
+Rajasthan,Rajsamand,D0174
+Rajasthan,Sawai Madhopur,D0175
+Rajasthan,Sikar,D0176
+Rajasthan,Sirohi,D0177
+Rajasthan,Sri Ganganagar,D0178
+Rajasthan,Tonk,D0179
+Rajasthan,Udaipur,D0180
+Madhya Pradesh,Agar Malwa,D0181
+Madhya Pradesh,Alirajpur,D0182
+Madhya Pradesh,Anuppur,D0183
+Madhya Pradesh,Ashoknagar,D0184
+Madhya Pradesh,Balaghat,D0185
+Madhya Pradesh,Barwani,D0186
+Madhya Pradesh,Betul,D0187
+Madhya Pradesh,Bhind,D0188
+Madhya Pradesh,Bhopal,D0189
+Madhya Pradesh,Burhanpur,D0190
+Madhya Pradesh,Chhatarpur,D0191
+Madhya Pradesh,Chhindwara,D0192
+Madhya Pradesh,Damoh,D0193
+Madhya Pradesh,Datia,D0194
+Madhya Pradesh,Dewas,D0195
+Madhya Pradesh,Dhar,D0196
+Madhya Pradesh,Dindori,D0197
+Madhya Pradesh,Guna,D0198
+Madhya Pradesh,Gwalior,D0199
+Madhya Pradesh,Harda,D0200
+Madhya Pradesh,Hoshangabad,D0201
+Madhya Pradesh,Indore,D0202
+Madhya Pradesh,Jabalpur,D0203
+Madhya Pradesh,Jhabua,D0204
+Madhya Pradesh,Katni,D0205
+Madhya Pradesh,Khandwa,D0206
+Madhya Pradesh,Khargone,D0207
+Madhya Pradesh,Mandla,D0208
+Madhya Pradesh,Mandsaur,D0209
+Madhya Pradesh,Morena,D0210
+Madhya Pradesh,Narsinghpur,D0211
+Madhya Pradesh,Neemuch,D0212
+Madhya Pradesh,Panna,D0213
+Madhya Pradesh,Raisen,D0214
+Madhya Pradesh,Rajgarh,D0215
+Madhya Pradesh,Ratlam,D0216
+Madhya Pradesh,Rewa,D0217
+Madhya Pradesh,Sagar,D0218
+Madhya Pradesh,Satna,D0219
+Madhya Pradesh,Sehore,D0220
+Madhya Pradesh,Seoni,D0221
+Madhya Pradesh,Shahdol,D0222
+Madhya Pradesh,Shajapur,D0223
+Madhya Pradesh,Sheopur,D0224
+Madhya Pradesh,Shivpuri,D0225
+Madhya Pradesh,Sidhi,D0226
+Madhya Pradesh,Singrauli,D0227
+Madhya Pradesh,Tikamgarh,D0228
+Madhya Pradesh,Ujjain,D0229
+Madhya Pradesh,Umaria,D0230
+Madhya Pradesh,Vidisha,D0231
+Tamil Nadu,Ariyalur,D0232
+Tamil Nadu,Chennai,D0233
+Tamil Nadu,Coimbatore,D0234
+Tamil Nadu,Cuddalore,D0235
+Tamil Nadu,Dharmapuri,D0236
+Tamil Nadu,Dindigul,D0237
+Tamil Nadu,Erode,D0238
+Tamil Nadu,Kallakurichi,D0239
+Tamil Nadu,Kanchipuram,D0240
+Tamil Nadu,Kanyakumari,D0241
+Tamil Nadu,Karur,D0242
+Tamil Nadu,Krishnagiri,D0243
+Tamil Nadu,Madurai,D0244
+Tamil Nadu,Mayiladuthurai,D0245
+Tamil Nadu,Nagapattinam,D0246
+Tamil Nadu,Namakkal,D0247
+Tamil Nadu,Nilgiris,D0248
+Tamil Nadu,Perambalur,D0249
+Tamil Nadu,Pudukkottai,D0250
+Tamil Nadu,Ramanathapuram,D0251
+Tamil Nadu,Ranipet,D0252
+Tamil Nadu,Salem,D0253
+Tamil Nadu,Sivaganga,D0254
+Tamil Nadu,Tenkasi,D0255
+Tamil Nadu,Thanjavur,D0256
+Tamil Nadu,Theni,D0257
+Tamil Nadu,Thoothukudi,D0258
+Tamil Nadu,Tiruchirappalli,D0259
+Tamil Nadu,Tirunelveli,D0260
+Tamil Nadu,Tiruppur,D0261
+Tamil Nadu,Tiruvallur,D0262
+Tamil Nadu,Tiruvannamalai,D0263
+Tamil Nadu,Tiruvarur,D0264
+Tamil Nadu,Vellore,D0265
+Tamil Nadu,Viluppuram,D0266
+Tamil Nadu,Virudhunagar,D0267
+Gujarat,Ahmedabad,D0268
+Gujarat,Amreli,D0269
+Gujarat,Anand,D0270
+Gujarat,Aravalli,D0271
+Gujarat,Banaskantha,D0272
+Gujarat,Bharuch,D0273
+Gujarat,Bhavnagar,D0274
+Gujarat,Botad,D0275
+Gujarat,Chhota Udaipur,D0276
+Gujarat,Dahod,D0277
+Gujarat,Dang,D0278
+Gujarat,Gandhinagar,D0279
+Gujarat,Gir Somnath,D0280
+Gujarat,Jamnagar,D0281
+Gujarat,Junagadh,D0282
+Gujarat,Kheda,D0283
+Gujarat,Kutch,D0284
+Gujarat,Mahisagar,D0285
+Gujarat,Mehsana,D0286
+Gujarat,Morbi,D0287
+Gujarat,Narmada,D0288
+Gujarat,Navsari,D0289
+Gujarat,Panchmahal,D0290
+Gujarat,Patan,D0291
+Gujarat,Porbandar,D0292
+Gujarat,Rajkot,D0293
+Gujarat,Sabarkantha,D0294
+Gujarat,Surat,D0295
+Gujarat,Surendranagar,D0296
+Gujarat,Tapi,D0297
+Gujarat,Vadodara,D0298
+Gujarat,Valsad,D0299
+Karnataka,Bagalkot,D0300
+Karnataka,Ballari,D0301
+Karnataka,Belagavi,D0302
+Karnataka,Bengaluru Rural,D0303
+Karnataka,Bengaluru Urban,D0304
+Karnataka,Bidar,D0305
+Karnataka,Chamarajanagar,D0306
+Karnataka,Chikballapur,D0307
+Karnataka,Chikkamagaluru,D0308
+Karnataka,Chitradurga,D0309
+Karnataka,Dakshina Kannada,D0310
+Karnataka,Davanagere,D0311
+Karnataka,Dharwad,D0312
+Karnataka,Gadag,D0313
+Karnataka,Hassan,D0314
+Karnataka,Haveri,D0315
+Karnataka,Kalaburagi,D0316
+Karnataka,Kodagu,D0317
+Karnataka,Kolar,D0318
+Karnataka,Koppal,D0319
+Karnataka,Mandya,D0320
+Karnataka,Mysuru,D0321
+Karnataka,Raichur,D0322
+Karnataka,Ramanagara,D0323
+Karnataka,Shivamogga,D0324
+Karnataka,Tumakuru,D0325
+Karnataka,Udupi,D0326
+Karnataka,Uttara Kannada,D0327
+Karnataka,Vijayapura,D0328
+Karnataka,Yadgir,D0329
+West Bengal,Alipurduar,D0330
+West Bengal,Bankura,D0331
+West Bengal,Birbhum,D0332
+West Bengal,Cooch Behar,D0333
+West Bengal,Dakshin Dinajpur,D0334
+West Bengal,Darjeeling,D0335
+West Bengal,Hooghly,D0336
+West Bengal,Howrah,D0337
+West Bengal,Jalpaiguri,D0338
+West Bengal,Jhargram,D0339
+West Bengal,Kalimpong,D0340
+West Bengal,Kolkata,D0341
+West Bengal,Maldah,D0342
+West Bengal,Murshidabad,D0343
+West Bengal,Nadia,D0344
+West Bengal,North 24 Parganas,D0345
+West Bengal,Paschim Bardhaman,D0346
+West Bengal,Paschim Medinipur,D0347
+West Bengal,Purba Bardhaman,D0348
+West Bengal,Purba Medinipur,D0349
+West Bengal,Purulia,D0350
+West Bengal,South 24 Parganas,D0351
+West Bengal,Uttar Dinajpur,D0352
+Andhra Pradesh,Anakapalli,D0353
+Andhra Pradesh,Ananthapuramu,D0354
+Andhra Pradesh,Annamayya,D0355
+Andhra Pradesh,Bapatla,D0356
+Andhra Pradesh,Chittoor,D0357
+Andhra Pradesh,East Godavari,D0358
+Andhra Pradesh,Eluru,D0359
+Andhra Pradesh,Guntur,D0360
+Andhra Pradesh,Kadapa,D0361
+Andhra Pradesh,Kakinada,D0362
+Andhra Pradesh,Krishna,D0363
+Andhra Pradesh,Kurnool,D0364
+Andhra Pradesh,Nandyal,D0365
+Andhra Pradesh,NTR,D0366
+Andhra Pradesh,Palnadu,D0367
+Andhra Pradesh,Prakasam,D0368
+Andhra Pradesh,Sri Potti Sriramulu Nellore,D0369
+Andhra Pradesh,Srikakulam,D0370
+Andhra Pradesh,Tirupati,D0371
+Andhra Pradesh,Visakhapatnam,D0372
+Andhra Pradesh,Vizianagaram,D0373
+Andhra Pradesh,West Godavari,D0374
+Telangana,Adilabad,D0375
+Telangana,Bhadradri Kothagudem,D0376
+Telangana,Hanumakonda,D0377
+Telangana,Hyderabad,D0378
+Telangana,Jagitial,D0379
+Telangana,Jangaon,D0380
+Telangana,Jayashankar Bhupalpally,D0381
+Telangana,Jogulamba Gadwal,D0382
+Telangana,Kamareddy,D0383
+Telangana,Karimnagar,D0384
+Telangana,Khammam,D0385
+Telangana,Kumuram Bheem,D0386
+Telangana,Mahabubabad,D0387
+Telangana,Mahbubnagar,D0388
+Telangana,Mancherial,D0389
+Telangana,Medak,D0390
+Telangana,Medchal Malkajgiri,D0391
+Telangana,Mulugu,D0392
+Telangana,Nagarkurnool,D0393
+Telangana,Nalgonda,D0394
+Telangana,Narayanpet,D0395
+Telangana,Nirmal,D0396
+Telangana,Nizamabad,D0397
+Telangana,Peddapalli,D0398
+Telangana,Rajanna Sircilla,D0399
+Telangana,Rangareddy,D0400
+Telangana,Sangareddy,D0401
+Telangana,Siddipet,D0402
+Telangana,Suryapet,D0403
+Telangana,Vikarabad,D0404
+Telangana,Wanaparthy,D0405
+Telangana,Warangal Rural,D0406
+Telangana,Warangal Urban,D0407
+Telangana,Yadadri Bhuvanagiri,D0408
+Odisha,Angul,D0409
+Odisha,Balangir,D0410
+Odisha,Balasore,D0411
+Odisha,Bargarh,D0412
+Odisha,Bhadrak,D0413
+Odisha,Boudh,D0414
+Odisha,Cuttack,D0415
+Odisha,Deogarh,D0416
+Odisha,Dhenkanal,D0417
+Odisha,Gajapati,D0418
+Odisha,Ganjam,D0419
+Odisha,Jagatsinghpur,D0420
+Odisha,Jajpur,D0421
+Odisha,Jharsuguda,D0422
+Odisha,Kalahandi,D0423
+Odisha,Kandhamal,D0424
+Odisha,Kendrapara,D0425
+Odisha,Kendujhar,D0426
+Odisha,Khordha,D0427
+Odisha,Koraput,D0428
+Odisha,Malkangiri,D0429
+Odisha,Mayurbhanj,D0430
+Odisha,Nabarangpur,D0431
+Odisha,Nayagarh,D0432
+Odisha,Nuapada,D0433
+Odisha,Puri,D0434
+Odisha,Rayagada,D0435
+Odisha,Sambalpur,D0436
+Odisha,Subarnapur,D0437
+Odisha,Sundargarh,D0438
+Punjab,Amritsar,D0439
+Punjab,Barnala,D0440
+Punjab,Bathinda,D0441
+Punjab,Faridkot,D0442
+Punjab,Fatehgarh Sahib,D0443
+Punjab,Fazilka,D0444
+Punjab,Ferozepur,D0445
+Punjab,Gurdaspur,D0446
+Punjab,Hoshiarpur,D0447
+Punjab,Jalandhar,D0448
+Punjab,Kapurthala,D0449
+Punjab,Ludhiana,D0450
+Punjab,Mansa,D0451
+Punjab,Moga,D0452
+Punjab,Muktsar,D0453
+Punjab,Nawanshahr,D0454
+Punjab,Pathankot,D0455
+Punjab,Patiala,D0456
+Punjab,Rupnagar,D0457
+Punjab,Sahibzada Ajit Singh Nagar,D0458
+Punjab,Sangrur,D0459
+Punjab,Tarn Taran,D0460
+Haryana,Ambala,D0461
+Haryana,Bhiwani,D0462
+Haryana,Charkhi Dadri,D0463
+Haryana,Faridabad,D0464
+Haryana,Fatehabad,D0465
+Haryana,Gurugram,D0466
+Haryana,Hisar,D0467
+Haryana,Jhajjar,D0468
+Haryana,Jind,D0469
+Haryana,Kaithal,D0470
+Haryana,Karnal,D0471
+Haryana,Kurukshetra,D0472
+Haryana,Mahendragarh,D0473
+Haryana,Nuh,D0474
+Haryana,Palwal,D0475
+Haryana,Panchkula,D0476
+Haryana,Panipat,D0477
+Haryana,Rewari,D0478
+Haryana,Rohtak,D0479
+Haryana,Sirsa,D0480
+Haryana,Sonipat,D0481
+Haryana,Yamunanagar,D0482
+Jharkhand,Bokaro,D0483
+Jharkhand,Chatra,D0484
+Jharkhand,Deoghar,D0485
+Jharkhand,Dhanbad,D0486
+Jharkhand,Dumka,D0487
+Jharkhand,East Singhbhum,D0488
+Jharkhand,Garhwa,D0489
+Jharkhand,Giridih,D0490
+Jharkhand,Godda,D0491
+Jharkhand,Gumla,D0492
+Jharkhand,Hazaribagh,D0493
+Jharkhand,Jamtara,D0494
+Jharkhand,Khunti,D0495
+Jharkhand,Koderma,D0496
+Jharkhand,Latehar,D0497
+Jharkhand,Lohardaga,D0498
+Jharkhand,Pakur,D0499
+Jharkhand,Palamu,D0500
+Jharkhand,Ramgarh,D0501
+Jharkhand,Ranchi,D0502
+Jharkhand,Sahibganj,D0503
+Jharkhand,Seraikela Kharsawan,D0504
+Jharkhand,Simdega,D0505
+Jharkhand,West Singhbhum,D0506
+Chhattisgarh,Balod,D0507
+Chhattisgarh,Baloda Bazar,D0508
+Chhattisgarh,Balrampur,D0509
+Chhattisgarh,Bastar,D0510
+Chhattisgarh,Bemetara,D0511
+Chhattisgarh,Bijapur,D0512
+Chhattisgarh,Bilaspur,D0513
+Chhattisgarh,Dantewada,D0514
+Chhattisgarh,Dhamtari,D0515
+Chhattisgarh,Durg,D0516
+Chhattisgarh,Gariaband,D0517
+Chhattisgarh,Janjgir Champa,D0518
+Chhattisgarh,Jashpur,D0519
+Chhattisgarh,Kabirdham,D0520
+Chhattisgarh,Kanker,D0521
+Chhattisgarh,Kondagaon,D0522
+Chhattisgarh,Korba,D0523
+Chhattisgarh,Koriya,D0524
+Chhattisgarh,Mahasamund,D0525
+Chhattisgarh,Mungeli,D0526
+Chhattisgarh,Narayanpur,D0527
+Chhattisgarh,Raigarh,D0528
+Chhattisgarh,Raipur,D0529
+Chhattisgarh,Rajnandgaon,D0530
+Chhattisgarh,Sukma,D0531
+Chhattisgarh,Surajpur,D0532
+Chhattisgarh,Surguja,D0533
+Assam,Bajali,D0534
+Assam,Baksa,D0535
+Assam,Barpeta,D0536
+Assam,Biswanath,D0537
+Assam,Bongaigaon,D0538
+Assam,Cachar,D0539
+Assam,Charaideo,D0540
+Assam,Chirang,D0541
+Assam,Darrang,D0542
+Assam,Dhemaji,D0543
+Assam,Dhubri,D0544
+Assam,Dibrugarh,D0545
+Assam,Dima Hasao,D0546
+Assam,Goalpara,D0547
+Assam,Golaghat,D0548
+Assam,Hailakandi,D0549
+Assam,Hojai,D0550
+Assam,Jorhat,D0551
+Assam,Kamrup,D0552
+Assam,Kamrup Metropolitan,D0553
+Assam,Karbi Anglong,D0554
+Assam,Karimganj,D0555
+Assam,Kokrajhar,D0556
+Assam,Lakhimpur,D0557
+Assam,Majuli,D0558
+Assam,Morigaon,D0559
+Assam,Nagaon,D0560
+Assam,Nalbari,D0561
+Assam,Sivasagar,D0562
+Assam,Sonitpur,D0563
+Assam,Tinsukia,D0564
+Assam,Udalguri,D0565
+Assam,West Karbi Anglong,D0566
+Kerala,Alappuzha,D0567
+Kerala,Ernakulam,D0568
+Kerala,Idukki,D0569
+Kerala,Kannur,D0570
+Kerala,Kasaragod,D0571
+Kerala,Kollam,D0572
+Kerala,Kottayam,D0573
+Kerala,Kozhikode,D0574
+Kerala,Malappuram,D0575
+Kerala,Palakkad,D0576
+Kerala,Pathanamthitta,D0577
+Kerala,Thiruvananthapuram,D0578
+Kerala,Thrissur,D0579
+Kerala,Wayanad,D0580
+Himachal Pradesh,Bilaspur,D0581
+Himachal Pradesh,Chamba,D0582
+Himachal Pradesh,Hamirpur,D0583
+Himachal Pradesh,Kangra,D0584
+Himachal Pradesh,Kinnaur,D0585
+Himachal Pradesh,Kullu,D0586
+Himachal Pradesh,Lahaul Spiti,D0587
+Himachal Pradesh,Mandi,D0588
+Himachal Pradesh,Shimla,D0589
+Himachal Pradesh,Sirmaur,D0590
+Himachal Pradesh,Solan,D0591
+Himachal Pradesh,Una,D0592
+Uttarakhand,Almora,D0593
+Uttarakhand,Bageshwar,D0594
+Uttarakhand,Chamoli,D0595
+Uttarakhand,Champawat,D0596
+Uttarakhand,Dehradun,D0597
+Uttarakhand,Haridwar,D0598
+Uttarakhand,Nainital,D0599
+Uttarakhand,Pauri Garhwal,D0600
+Uttarakhand,Pithoragarh,D0601
+Uttarakhand,Rudraprayag,D0602
+Uttarakhand,Tehri Garhwal,D0603
+Uttarakhand,Udham Singh Nagar,D0604
+Uttarakhand,Uttarkashi,D0605
+Goa,North Goa,D0606
+Goa,South Goa,D0607
+Tripura,Dhalai,D0608
+Tripura,Gomati,D0609
+Tripura,Khowai,D0610
+Tripura,North Tripura,D0611
+Tripura,Sepahijala,D0612
+Tripura,South Tripura,D0613
+Tripura,Unakoti,D0614
+Tripura,West Tripura,D0615
+Meghalaya,East Garo Hills,D0616
+Meghalaya,East Jaintia Hills,D0617
+Meghalaya,East Khasi Hills,D0618
+Meghalaya,Ri Bhoi,D0619
+Meghalaya,South Garo Hills,D0620
+Meghalaya,West Garo Hills,D0621
+Meghalaya,West Jaintia Hills,D0622
+Meghalaya,West Khasi Hills,D0623
+Manipur,Bishnupur,D0624
+Manipur,Chandel,D0625
+Manipur,Churachandpur,D0626
+Manipur,Imphal East,D0627
+Manipur,Imphal West,D0628
+Manipur,Jiribam,D0629
+Manipur,Kakching,D0630
+Manipur,Kangpokpi,D0631
+Manipur,Senapati,D0632
+Manipur,Tamenglong,D0633
+Manipur,Thoubal,D0634
+Manipur,Ukhrul,D0635
+Nagaland,Dimapur,D0636
+Nagaland,Kiphire,D0637
+Nagaland,Kohima,D0638
+Nagaland,Longleng,D0639
+Nagaland,Mokokchung,D0640
+Nagaland,Mon,D0641
+Nagaland,Peren,D0642
+Nagaland,Phek,D0643
+Nagaland,Tuensang,D0644
+Nagaland,Wokha,D0645
+Nagaland,Zunheboto,D0646
+Arunachal Pradesh,Anjaw,D0647
+Arunachal Pradesh,Changlang,D0648
+Arunachal Pradesh,Dibang Valley,D0649
+Arunachal Pradesh,East Kameng,D0650
+Arunachal Pradesh,East Siang,D0651
+Arunachal Pradesh,Kamle,D0652
+Arunachal Pradesh,Kra Daadi,D0653
+Arunachal Pradesh,Kurung Kumey,D0654
+Arunachal Pradesh,Lohit,D0655
+Arunachal Pradesh,Longding,D0656
+Arunachal Pradesh,Lower Dibang Valley,D0657
+Arunachal Pradesh,Lower Siang,D0658
+Arunachal Pradesh,Lower Subansiri,D0659
+Arunachal Pradesh,Namsai,D0660
+Arunachal Pradesh,Papum Pare,D0661
+Arunachal Pradesh,Tawang,D0662
+Arunachal Pradesh,Tirap,D0663
+Arunachal Pradesh,Upper Siang,D0664
+Arunachal Pradesh,Upper Subansiri,D0665
+Arunachal Pradesh,West Kameng,D0666
+Arunachal Pradesh,West Siang,D0667
+Mizoram,Aizawl,D0668
+Mizoram,Champhai,D0669
+Mizoram,Hnahthial,D0670
+Mizoram,Khawzawl,D0671
+Mizoram,Kolasib,D0672
+Mizoram,Lawngtlai,D0673
+Mizoram,Lunglei,D0674
+Mizoram,Mamit,D0675
+Mizoram,Saiha,D0676
+Mizoram,Saitual,D0677
+Mizoram,Serchhip,D0678
+Sikkim,East Sikkim,D0679
+Sikkim,North Sikkim,D0680
+Sikkim,South Sikkim,D0681
+Sikkim,West Sikkim,D0682
+Jammu and Kashmir,Anantnag,D0683
+Jammu and Kashmir,Bandipora,D0684
+Jammu and Kashmir,Baramulla,D0685
+Jammu and Kashmir,Budgam,D0686
+Jammu and Kashmir,Doda,D0687
+Jammu and Kashmir,Ganderbal,D0688
+Jammu and Kashmir,Jammu,D0689
+Jammu and Kashmir,Kathua,D0690
+Jammu and Kashmir,Kishtwar,D0691
+Jammu and Kashmir,Kulgam,D0692
+Jammu and Kashmir,Kupwara,D0693
+Jammu and Kashmir,Poonch,D0694
+Jammu and Kashmir,Pulwama,D0695
+Jammu and Kashmir,Rajouri,D0696
+Jammu and Kashmir,Ramban,D0697
+Jammu and Kashmir,Reasi,D0698
+Jammu and Kashmir,Samba,D0699
+Jammu and Kashmir,Shopian,D0700
+Jammu and Kashmir,Srinagar,D0701
+Jammu and Kashmir,Udhampur,D0702
